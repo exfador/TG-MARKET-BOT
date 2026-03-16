@@ -1,0 +1,4 @@
+aiogram>=3.4.0
+aiohttp>=3.9.0
+Kurigram
+tgcrypto

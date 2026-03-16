@@ -1,0 +1,14 @@
+{
+  "bot_token": "token",
+  "sessions_dir": "sessions",
+  "authorized_user_ids": [8029299947],
+  "debug": true,
+  "proxy_enabled": true,
+  "proxy": {
+    "scheme": "http",
+    "hostname": "",
+    "port": 8080,
+    "username": "",
+    "password": ""
+  }
+}
