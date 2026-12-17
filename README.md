@@ -1,5 +1,3 @@
-![Telegram Gifts](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-TG-MARKET-BOT.png)
-
 # Цены на подарки Telegram в Stars
 
 Выберите подарок в каталоге, чтобы посмотреть предложения на вторичном рынке. Для сравнения нескольких подарков бот найдёт минимальную цену каждого из них.
